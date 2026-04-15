@@ -1,0 +1,6 @@
+{
+  "num_test_samples": 10710,
+  "threshold": 0.051686433143913746,
+  "predicted_anomalies": 512,
+  "symbolic_flags": 386
+}
